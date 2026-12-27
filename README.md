@@ -1,6 +1,6 @@
 # Hi, I'm Benjamín Huaiquián 👋
 
-**Cybersecurity Student @ Universidad Mayor (Chile) | Aspiring AppSec & Web Security Intern**
+**Cybersecurity Student @ Universidad Mayor (Chile) | Aspiring AppSec & Web Security**
 
 I am currently building my technical foundation from the ground up in **Application Security (AppSec)**, **Web Security**, and **Python Automation**. My goal is to understand how web applications work and fail under the hood, documenting my hands-on progress step by step.
 
